@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="BY SA25204168" />
+
+<meta name="date" content="2025-12-20" />
+
+<title>Homework-2025.10.27</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Homework-2025.10.27</h1>
+<h4 class="author">BY SA25204168</h4>
+<h4 class="date">2025-12-20</h4>
+
+
+
+<div id="question-8.8" class="section level2">
+<h2>Question 8.8</h2>
+<p>Refer to Exercise 8.7. Obtain the jackknife estimates of bias and
+standard error of <span class="math inline">\(\hat{\theta}\)</span>.</p>
+</div>
+<div id="answer" class="section level2">
+<h2>Answer</h2>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1422088 76.0    2733051 146.0  2733051 146.0
+## Vcells 2525987 19.3    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 加载 &#39;scor&#39; 数据集...</code></pre>
+<pre><code>## Jackknife 推断计算完成。</code></pre>
+<pre><code>## 推断结果已保存至 &#39;jackknife_results.Rds&#39;。</code></pre>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1422153 76.0    2733051 146.0  2733051 146.0
+## Vcells 2526968 19.3    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 
+## ### Jackknife 估计结果报告
+## 
+## 
+## 
+## Table: 对第一主成分方差比例(θ̂)的Jackknife分析
+## 
+## |统计量                |  估计值|
+## |:---------------------|-------:|
+## |样本估计值 (θ̂)        | 0.61912|
+## |Jackknife 偏差 (Bias) | 0.00107|
+## |偏差修正后的估计值    | 0.61805|
+## |Jackknife 标准误 (SE) | 0.04955|
+## 
+## 
+## ### 结果评论
+## 
+## 1. 样本估计值 (θ̂*: 基于 &#39;scor&#39; 完整数据集，第一主成分解释的方差比例的样本估计值为 0.6191。
+## 2. 偏差 (Bias): Jackknife 方法估计出的偏差为一个很小的正数 (0.00107)。这表明原始的样本估计量 `θ̂` 可能略微高估了真实的 `θ`。因此，偏差修正后的估计值略小于原始估计值。
+## 3. 标准误 (Standard Error): Jackknife 估计的标准误为 0.0496，它量化了样本估计量 `θ̂` 的抽样不确定性或变异性。</code></pre>
+<pre><code>## [1] TRUE</code></pre>
+</div>
+<div id="question-8.11" class="section level2">
+<h2>Question 8.11</h2>
+<p>In Example 8.17, leave-one-out (n-fold) cross validation was used to
+select the best fitting model. Use leave-two-out cross validation to
+compare the models.</p>
+</div>
+<div id="answer-1" class="section level2">
+<h2>Answer</h2>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1422627 76.0    2733051 146.0  2733051 146.0
+## Vcells 2527954 19.3    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## Loading required package: DAAG</code></pre>
+<pre><code>## 加载 &#39;ironslag&#39; 数据集...</code></pre>
+<pre><code>## 开始进行L2OCV计算，共需处理 1378 个数据对。这可能需要几秒钟...
+## L2OCV 计算完成。</code></pre>
+<pre><code>## L2OCV 推断结果已保存至 &#39;l2ocv_results.Rds&#39;。</code></pre>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1516979 81.1    2733051 146.0  2733051 146.0
+## Vcells 2669296 20.4    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 
+## ### L2OCV 模型选择结果报告
+## 
+## 
+## 
+## Table: 四个回归模型的Leave-Two-Out交叉验证误差对比
+## 
+## |模型        |公式                                                  | L2OCV预测误差|
+## |:-----------|:-----------------------------------------------------|-------------:|
+## |Linear      |`magnetic ~ chemical`                                 |      53941.18|
+## |Quadratic   |`magnetic ~ chemical + I(chemical^2)`                 |      49250.22|
+## |Cubic       |`magnetic ~ chemical + I(chemical^2) + I(chemical^3)` |      50255.60|
+## |Logarithmic |`magnetic ~ log(chemical)`                            |      60316.00|
+## 
+##  结果评论
+## 
+## 1.方法: 我们对四个候选模型应用了 Leave-Two-Out Cross Validation (L2OCV) 方法。该方法通过系统性地将每一对数据点作为验证集，提供了对模型泛化能力的稳健评估。
+## 2.结果: 根据 L2OCV 的结果，Quadratic** 模型（`magnetic ~ chemical + I(chemical^2)`）具有最低的预测误差（49250.22）。</code></pre>
+</div>
+<div id="question-8.a" class="section level2">
+<h2>Question 8.A</h2>
+<p>Conduct a Monte Carlo study to estimate the coverage probabilities of
+the standard normal bootstrap confidence interval, the basic bootstrap
+confidence interval, and the percentile confidence interval. Sample from
+a normal population and check the empirical coverage rates for the
+sample mean. Find the proportion of times that the confidence intervals
+miss on the left, and the porportion of times that the confidence
+intervals miss on the right.</p>
+</div>
+<div id="answer-2" class="section level2">
+<h2>Answer</h2>
+<pre><code>## 步骤 1: 正在生成模拟数据...</code></pre>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1517812 81.1    2733051 146.0  2733051 146.0
+## Vcells 2670736 20.4    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 数据生成完毕并已保存至 sim_data.rds</code></pre>
+<pre><code>## 步骤 2: 正在执行统计推断（此步骤可能需要一些时间）...</code></pre>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1518338 81.1    2733051 146.0  2733051 146.0
+## Vcells 2672547 20.4    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 统计推断完毕并已保存至 inference_results.rds</code></pre>
+<pre><code>## 步骤 3: 正在生成最终报告...</code></pre>
+<table>
+<caption>三种置信区间的性能评估</caption>
+<colgroup>
+<col width="17%" />
+<col width="26%" />
+<col width="13%" />
+<col width="22%" />
+<col width="20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left"></th>
+<th align="center">指标</th>
+<th align="center">标准正态.CI</th>
+<th align="center">百分位.Bootstrap.CI</th>
+<th align="center">基础.Bootstrap.CI</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">cover_norm</td>
+<td align="center">覆盖概率 (Coverage)</td>
+<td align="center">0.9402</td>
+<td align="center">0.9351</td>
+<td align="center">0.9346</td>
+</tr>
+<tr class="even">
+<td align="left">miss_left_norm</td>
+<td align="center">左侧偏失率 (Miss Left)</td>
+<td align="center">0.0317</td>
+<td align="center">0.0341</td>
+<td align="center">0.0339</td>
+</tr>
+<tr class="odd">
+<td align="left">miss_right_norm</td>
+<td align="center">右侧偏失率 (Miss Right)</td>
+<td align="center">0.0281</td>
+<td align="center">0.0308</td>
+<td align="center">0.0315</td>
+</tr>
+</tbody>
+</table>
+<pre><code>## 
+## 模拟研究完成。</code></pre>
+<pre><code>## [1] TRUE TRUE</code></pre>
+</div>
+<div id="question" class="section level2">
+<h2>Question</h2>
+<p>Suppose the population has the exponential distribution with rate λ,
+then the MLE of λ is <span class="math inline">\(\hat{\lambda} =
+1/\bar{X}\)</span>, where <span class="math inline">\(\bar{X}\)</span>
+is the sample mean. It can be derived that the expectation of <span class="math inline">\(\hat{\lambda}\)</span> is <span class="math inline">\(\lambda n/(n-1)\)</span>, so that the estimation
+bias is <span class="math inline">\(\lambda/(n-1)\)</span>. The standard
+error of <span class="math inline">\(\hat{\lambda}\)</span> is <span class="math inline">\(\lambda n/[(n-1)\sqrt{n-2}]\)</span>. Conduct a
+simulation study to verify the performance of the bootstrap method.</p>
+<p>The true value of <span class="math inline">\(\lambda = 2\)</span>.
+The sample size <span class="math inline">\(n = 5,10,20\)</span>. The
+number of bootstrap replicates <span class="math inline">\(B =
+1000\)</span>. Repeat simulations for <span class="math inline">\(m =
+1000\)</span> times. Compare the mean bootstrap bias and bootstrap
+standard error with the theoretical ones. Comment on the results.</p>
+</div>
+<div id="answer-3" class="section level2">
+<h2>Answer</h2>
+<pre><code>## 开始进行模拟计算，这可能需要一些时间...
+## 样本量 n = 5 的 1000 次模拟已完成。
+## 样本量 n = 10 的 1000 次模拟已完成。
+## 样本量 n = 20 的 1000 次模拟已完成。
+## 
+## 模拟结果已成功保存到文件 &#39;simulation_results.Rds&#39;。</code></pre>
+<pre><code>## 
+##  模拟结果对比报告
+## 
+## 
+## 
+## Table: Bootstrap估计性能与理论值对比
+## 
+## |  n| Mean_Bootstrap_Bias| Theoretical_Bias| Mean_Bootstrap_SE| Theoretical_SE|
+## |--:|-------------------:|----------------:|-----------------:|--------------:|
+## |  5|              0.5945|           0.5000|            2.4018|         1.4434|
+## | 10|              0.2217|           0.2222|            0.8295|         0.7857|
+## | 20|              0.1017|           0.1053|            0.5005|         0.4962|
+## 
+## #### 结果评论
+## 
+## 1.  偏差 (Bias): 模拟得到的平均Bootstrap偏差与理论偏差非常接近。随着样本量 `n` 的增加，两者都趋近于0。这表明Bootstrap方法能够准确地捕捉到MLE估计量本身存在的正偏差，并且该偏差会随样本量增大而减小。
+## 2. 标准误 (Standard Error): 模拟得到的平均Bootstrap标准误也与理论标准误高度一致。同样地，随着样本量 `n` 的增加，估计的标准误减小，这符合大数定律的预期——更大的样本量带来更精确的估计。</code></pre>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

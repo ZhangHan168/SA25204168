@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="BY SA25204168" />
+
+<meta name="date" content="2025-12-20" />
+
+<title>Homework-2025.10.13</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Homework-2025.10.13</h1>
+<h4 class="author">BY SA25204168</h4>
+<h4 class="date">2025-12-20</h4>
+
+
+
+<div id="question-6.15" class="section level2">
+<h2>Question 6.15</h2>
+<p>Obtain the stratified importance sampling estimate in Example 6.14
+and compare it with the result of Example 6.11.</p>
+</div>
+<div id="answer" class="section level2">
+<h2>Answer</h2>
+<pre><code>## Inference results saved to: importance_standard.RData</code></pre>
+<pre><code>## Inference results saved to: importance_stratified.RData</code></pre>
+<pre><code>## ### Standard Importance Sampling (Example 6.14 Style)
+## - Integral Estimate: 0.400766 
+## - Estimated Variance: 2.5e-07 
+## 
+## ### Stratified Importance Sampling (Problem 6.15)
+## - Integral Estimate: 0.200406 
+## - Estimated Variance: 3e-08 
+## 
+## ### Variance Reduction Comparison (Similar to Example 6.11)
+## Stratified sampling reduces variance by ~87.2%.
+## This is analogous to Example 6.11’s use of antithetic variables, which also reduces variance by structuring samples to exploit correlation (here, via stratification).</code></pre>
+</div>
+<div id="question-7.3" class="section level2">
+<h2>Question 7.3</h2>
+<p>Plot the power curves for the t-test in Example 7.9 for sample sizes
+10, 20, 30, 40, and 50, but omit the standard error bars. Plot the
+curves on the same graph, each in a different color or different line
+type, and include a legend. Comment on the relation between power and
+sample size.</p>
+</div>
+<div id="answer-1" class="section level2">
+<h2>Answer</h2>
+<p><img role="img" src="data:image/png;base64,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" /><!-- -->
+从功效曲线可见： 1. 样本量越大，功效曲线越陡峭，在相同效应量下功效越高。
+2.
+当备择假设均值远离原假设（如μ=600）时，即使小样本量（n=10）也能达到较高功效；而当效应量较小时（如μ=520），大样本量（n=50）的优势显著。
+3.
+随着样本量增加，曲线向原假设均值（500）靠近，说明检测微小效应的能力增强。</p>
+</div>
+<div id="question-7.6" class="section level2">
+<h2>Question 7.6</h2>
+<p>Suppose a 95% symmetric <span class="math inline">\(t\)</span>-interval is applied to estimate a mean,
+but the sample data are non-normal. Then the probability that the
+confidence interval covers the mean is not necessarily equal to 0.95.
+Use a Monte Carlo experiment to estimate the coverage probability of the
+<span class="math inline">\(t\)</span>-interval for random samples of
+<span class="math inline">\(\chi^2(2)\)</span> data with sample size
+<span class="math inline">\(n = 20\)</span>. Compare your <span class="math inline">\(t\)</span>-interval results with the simulation
+results in Example 7.4. (The <span class="math inline">\(t\)</span>-interval should be more robust to
+departures from normality than the interval for variance.)</p>
+</div>
+<div id="answer-2" class="section level2">
+<h2>Answer</h2>
+<div id="example-7.4-相关函数方差区间" class="section level4">
+<h4>1. Example 7.4 相关函数（方差区间）</h4>
+</div>
+<div id="problem-7.6-相关函数t区间" class="section level4">
+<h4>2. Problem 7.6 相关函数（t区间）</h4>
+<pre><code>## Example 7.4（方差区间，正态数据）：覆盖率 = 0.9506</code></pre>
+<pre><code>## Problem 7.6（t区间，χ²(2)数据）：覆盖率 = 0.9193</code></pre>
+<table>
+<caption>覆盖率对比表</caption>
+<colgroup>
+<col width="33%" />
+<col width="22%" />
+<col width="12%" />
+<col width="15%" />
+<col width="15%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">场景</th>
+<th align="left">数据分布</th>
+<th align="left">目标参数</th>
+<th align="left">理论覆盖率</th>
+<th align="right">模拟覆盖率</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Example 7.4（方差区间）</td>
+<td align="left">正态分布 N(0,4)</td>
+<td align="left">方差 σ²</td>
+<td align="left">95%</td>
+<td align="right">0.9506</td>
+</tr>
+<tr class="even">
+<td align="left">Problem 7.6（t区间）</td>
+<td align="left">卡方分布 χ²(2)</td>
+<td align="left">均值 μ</td>
+<td align="left">95%</td>
+<td align="right">0.9193</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<div id="question-7.a" class="section level2">
+<h2>Question 7.A</h2>
+<p>Use Monte Carlo simulation to investigate whether the empirical Type
+I error rate of the <em>t</em>-test is approximately equal to the
+nominal significance level <span class="math inline">\(\alpha\)</span>,
+when the sampled population is non-normal. The <em>t</em>-test is robust
+to mild departures from normality. Discuss the simulation results for
+the cases where the sampled population is (i) <span class="math inline">\(\chi^2(1)\)</span>, (ii) Uniform(0,2), and (iii)
+Exponential(rate=1). In each case, test <span class="math inline">\(H_0:
+\mu = \mu_0\)</span> vs <span class="math inline">\(H_1: \mu \neq
+\mu_0\)</span>, where <span class="math inline">\(\mu_0\)</span> is the
+mean of <span class="math inline">\(\chi^2(1)\)</span>, Uniform(0,2),
+and Exponential(1), respectively.</p>
+</div>
+<div id="answer-3" class="section level2">
+<h2>Answer</h2>
+<div id="对chi21分布的模拟" class="section level4">
+<h4>4.1 对<span class="math inline">\(\chi^2(1)\)</span>分布的模拟</h4>
+</div>
+<div id="对uniform02分布的模拟" class="section level4">
+<h4>4.2 对Uniform(0,2)分布的模拟</h4>
+</div>
+<div id="对exponentialrate1分布的模拟" class="section level4">
+<h4>4.3 对Exponential(rate=1)分布的模拟</h4>
+<pre><code>## === χ²(1) 分布结果 ===
+## 模拟次数: 10000
+## 名义水平α: 0.05
+## 经验I类错误率: 0.0893</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+<pre><code>## === Uniform(0,2) 分布结果 ===
+## 模拟次数: 10000
+## 名义水平α: 0.05
+## 经验I类错误率: 0.0516</code></pre>
+<p><img role="img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASAAAAEgCAMAAAAjXV6yAAAA4VBMVEUAAAAAADoAAGYAOjoAOmYAOpAAZmYAZpAAZrY6AAA6ADo6OgA6Ojo6OmY6OpA6ZpA6ZrY6kLY6kNtmAABmOgBmOjpmZgBmZmZmZpBmZrZmkJBmkLZmkNtmtttmtv+QOgCQOjqQZgCQZjqQZmaQkJCQkLaQtpCQtraQttuQ29uQ2/+t2Oa2ZgC2Zjq2Zma2kDq2kGa2kJC2kLa2tma2tpC2tra227a22/+2///bkDrbkGbbtmbbtpDbtrbb27bb29vb2//b/7bb////pQD/tmb/25D/27b/29v//7b//9v///8+wH8vAAAACXBIWXMAAA7DAAAOwwHHb6hkAAALeElEQVR4nO2dC3vTyBWGjyFprcXZZHMptEDYBmghdZZsiQkmsGFdO9j6/z+oc9FlZiT5k4ICRvreZzdY9uhI83rmzIxkJxKTtcj3PoFNh4IAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEGAzRT0aTKLz3ZOvecWR7szsNt8tKeKrJ4/vPSeXl1/Tl9L+fjwlS4ve38+f7Q+6hpBq2eyrXdeHsiw5IXVWSSyB045YXkwOFX7nYkMHufnc3MkIjuqMovo3vvgAMPZh0DQXO75T+TRH/7dPpjKfqyjDU69Cqjn92ZzVYnl0SgJMTavqOeWB8mhb14oZYvR48lk8nb0c36Stxc0V7UzJ1SDqTH6TO+Rx5pHZlvVRr3iBTLCFiM/+Dgpc32tfvwxcfhnch6q6bzPNLmCtHAtaCxJK1o9Mw5dQSb+ItJntzwyglYm+G0EpZVO3iiMFaB2eBV/EDnOnlRNYhHpg0yTmnguznaSU/+kT/RtNNDv7uTcNtvrWV7PJN7JaPTo7Wjn3YEq+Day3pOwquJz7ShVvoi2TmRr8ka2LyK5b5uVaqHvPUGW2oJU9V6rLrJ1mrwwTt79+KPqKPdNx1FF/nUo996p8h8fyOBp/CEy5dWx7ekO4+RnbE7DnM1YdGuJUm329M27uohca9OS1uoL0htqnze6oAlhK5A0tjey9fDR5OLA6E2CeS1o+fyx34JUonraSJA4PSIXlDyvS9qH238eJEUf6B/6+FP9U4XZj9PenzN2XsuOe5w4yYvqivh5tkLQX0ztHEHxtY0pW6+yor/axukJ0ii/yuVFmoPGMjxvImjrUv/cT16wXSztIrYPyfZlfK3Kq60rJedpVn5oSu6nQtxTMgdxteU5ZCz3n2Ye93V9wjMcHLsbWtBg53UgKPEjfz2Ptl7OrJjdyaHs2S42+Jsqtfo0OY9+ntm8t5r81+6mGrk0EXRs6jP0BCX1Nf/YIrq8etn+NFZsgFJBWuax/+xctv5tOsXF0QPVBm2jUTs/1vVRT45cJ6reu5eeoO13euA23TMTdHM4ONV21TA6eKKT+aOrYodVGWqVZf307bq+bpKDTpPHjqC0zNT2NtPibXnHilVTJujmQJz9DYvRk5ntZU7r1yaOTQvyuoR2chVlQ5VKzucqiUxVMVfQ6jzavVx92NGN8Uo/82Uym5cKcv6x8X/buVw3URxjQekIN9cVaCxIPZXNVNK5i57U2XmT4+Js8KBKkG3U+cbQdK9c0OrjkR5B0iz3RQ1/qj+9kfvRYGTGxcPBU1eQ6eBfTN66irbenawXlIwmrbSgYpLO/YRzBlO/fPp4NjidVgpSc+R9T5C26wiyveY8uqc77kX2hu4nLrJEr6bVuuCJyk8X5lSXRzvvl0frBE3N+atUmcxiSgQFOWidoGT+nQ3zJv+ksgJBU9vkklfP1Wx7XC3I3TD7TCaqqJuD7AEeOkcoFfTL7y9m6kBO4o/Xr8Xmkg/tVYL8UaxcUNIPp2ZqpPuiDTDO/RRSt2kZaXK5NsNcfUFxXBCkXnz9206+REsE7ao2dZgJEhNg6x8v7GE/oZm0PiuLnVuVCvLnQeWCklaTLzVMgEWURNc19mdHdqD3RnUraHvyR11Bw9gVNDWnnZfWzeXlm6AF6fFUHcdP4OtX81d6rmfnIlWC7Ez6SV6kKCid8enlrVmsmgDpzFPsjMU5qXk0nMXOfCgXNPwYuSZtS8sF6VEsTfr7rqAr2VJal4fZnMBkj6CLRXtmWauP9UutpUZ7zAvLtrE/5csW4Jqrn57oqcuDwk66WXy5dlpaKChpQX8cirhLl5uj5BqCvpwg5qLJ2L7Fbhczr+tpkhabX3T4JoKyxUPKIvK353m7uDmx7/LqJLjcUbIcU+NMnlZW52qCuJp8NsczFbVP/360m60x4psXL+2z17O0mZ1nF4QWR3ufk31eZm/Dt7lgNvUXCauTJ/7r47Dqm8O3EeQvCQuEF8w2ic285LpBUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggDtCJKMVsJtEi3XiIK+bbgNgIIAFASgIAAFASgI0KxGY5Gh+Tz4cUWBnguami8QmE+JV3wqtd+CVs+Ulrn9AoL/vcpbhfsxaFKj5YHqWXPzid15xed2+y2ILQiR5SCj6qvD/RBwFANwHgSgIECzGiVfGpTK7570XFD2ha2Sr53fItwPQeNh3sJhvgwzUbRwolgGWxBims5/whzEuxoJy4P8W/IthPsR4DwIQEGAW9ZoylFsI8JtABQEoCAAF6sAWbsZ0N/Fqph/BVSwx0sNcRxV0+PFauaGLShE3J8Cc1DFYjUI1yWcHCQoB/V4sSrOfy2E6xI280jSv776mk43BUlqhy2oSJaD2MXKYQ4CNJkH1Q7XJZrMpGuH6xJN1mK1w3WJRqv56ii87fN9wm0AFASQ4hZn0i7iPaSgAslazJlIf1Uduyqotbl09wV9ZQ27LajuPCb8hethuE7RpAWl1xPX3BlLr922ROvVbU6jHJRcioYtSP7TDpsjqO4otjzYnn03Qd+nWTadB43NH6/4PoL+1wq3FxSndzfW7jCV/R4LKnsiRP9Nnt4JEnG6ONql8HdWui+olautXRYUPKqm5ueDuimoBnU/H9RXQbU/3dFNQXjH2p8P6qCgWtc5+tyC7EIVjfN1v8zSNUFp3fBqtebng7omKM4vdXztJUUKoqB6gtZ/maVrgurnoFrhuicorjuK9V1QC3RVkLnaUeO2YW8Xq072Wbd/XxerNkPjC2Z9XmrU+gxwnxercVzjtnOvW1At6n6ZpbeCerxYbQsKqhWOgkA4CgLhKAiEoyAQjoJAOAoqROn2XY0WoaBa4SgIhKMgEI6CQDgKAuEoCISjIBCuv4J6e9unJn297VMXXrQH9Py2D4YtCMHbPgje9vlaKKhWuP4K4kRxPZworofDPIATRQBbEKL2l1naouIgLQZtVxCeKHaPludB3YOCALcUVPVllu7BFgSgIAAFAVperHaPlher3aPlpUb3aHmx2j3YggAt39XoHlysAjgPAlAQgIIAFASgIAAFASgIcDeCSqOK90Cye0RxdsOi1klJyaaUvXzrGxnrDtcSeaXtA/9QviBfFT4rCR5LXCEIRqrFnQgKq5wYSY8l4v0tPL80et+9F390QZJvO/UItJiNwEj1WYlfIGx63oFL9DXnLgSldRWn6finHAeCgvORqoqJ+OaDhmqbpqcvjzMWGa75TdiVlWm6Q/2w+f/Z35fMklPeZsKuJJngilPzzRY6mPvHYsUpPb73Ph6Pml/GusMknT4q/NaU4ibIK0H5sjSdbQZHSzfMxT77K/mbcVc5KEgwcSAtSNJO+aRYRQ8M9MSBfvft8D+wsPjp1Lvi16gubSNOJ3KOIo6aMJd62TfrfRWhqxN60Wz6eD441YIap6C7ykF+8OBXEGZtKd0s1LoqgztThbyo76rQ5ywb1YKC4JmeslYSZ67SwusnQqEgCZ/zRzknB+3rH8Nb1qF1xD/PUJDfxYqjevVZBYKKndTPaPkDM4rd4o7nHeWgIHiQh8V7o6VQq3WCCjPpoHzliGnmQbqjNePOuphTEQmyTNDFSupZrwW5mTofusrL35o7zUFdgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCPB/bPXuC7Zg1s0AAAAASUVORK5CYII=" /><!-- --></p>
+<pre><code>## === Exponential(rate=1) 分布结果 ===
+## 模拟次数: 10000
+## 名义水平α: 0.05
+## 经验I类错误率: 0.071</code></pre>
+<p><img role="img" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAASAAAAEgCAMAAAAjXV6yAAAA4VBMVEUAAAAAADoAAGYAOjoAOmYAOpAAZmYAZpAAZrY6AAA6ADo6OgA6Ojo6OmY6OpA6ZpA6ZrY6kLY6kNtmAABmOgBmOjpmZmZmZpBmZrZmkLZmkNtmtttmtv+QOgCQOjqQZgCQZjqQZmaQkJCQkLaQtpCQtraQttuQ29uQ2/+t2Oa2ZgC2Zjq2Zma2ZpC2kDq2kGa2kJC2tma2tpC2tra227a229u22/+2/9u2///bkDrbkGbbtmbbtpDbtrbb27bb29vb2//b/7bb////pQD/tmb/25D/27b/29v//7b//9v///81XRfAAAAACXBIWXMAAA7DAAAOwwHHb6hkAAALSElEQVR4nO2dC1vbyBlGx8R07QUKNZcUlnTZZptQ04ZNSFkUSNi6gtj6/z+oc9NoZiz5lUHcpPc8u8SSRp9mjuZq2SAyshDx1Bl47lAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgI8FIFfT2bZCcbx8G+m93NCTgtXd+SSWa/7J0Hu2fXf+THcq723qn0QrGKwtZm9u+LbPYmDGi3p9u948pzFjDWZ98MV4JUMuhg8iUSlIqV8ktk072/mheJGGUqms2Ly2sitiapGGTT3fVj/7oNC7rdWakUlFRcRp9TyezEZE8GGfn7tbCb9WCfLJPZvr6WP76defwszCFZddTFkjyYy6sSrgSNha1FszfaYcOCxqKksCYTcQkXn5NztZNnL/JrXJxs2FO/Kgsfh7199e+pEFty3/Ukc+W0OTlaX3/9cX3j87ZM+FHVouJm3gyVoNRl8mbYPxL9sw9C2E2Vzem2+ilz/HlXiL5ppVfy5at9k8Xee3k/+/qC6s72tqLdY2V75XdzUV021QZMJlKhcioT/7ojVs6Lo+aciyKgzIpBpk/kz6Epgtx9WPixLe5m6FtLSm5BKEhtyHM+qIQ6hMmbrWwfRH/v9dmnba3XBkutIJWVkfpxaLNsMqj353Us8fZLlYr+RbDbF5S6vSYTia4oiY2WRudcFAFDQf3/2HssE4y8klpbfr2abq9chP1shaA/7f55EgjKrk1M0X/nkv7NVE6T0UN9uPeruVkyy/IWXwrZIlVudeFU5hJdq8zrsUoiD87vtheVP36YmBT59sD4Xj3Prr2jtokVAX1BX7YmrhGMPRdFHzIWr36yO1WrS/VVQkGH/oYS1Nt4HwmyfsQPp8P+24kRs3m2I7ZUEzOCTL607bHZMbbN7SJ/beqXTDfIb2cS7fYEqYt8O11TlvW2PMMKyvNrj5pz/IBxCZ0gdywV/X/oRvFpd00GMZVG5mBflmdV7lz3nchibZ4HglY///J6Ypqni3670ztWdmVL7x2ozvz1pb0JuSBd10deTmR3cZyfn5j6bhvXIGoGbrcvaHZkUlhBprbYxJl31JzjB6wQlLhjN+sHE9PKVKvyTBzqGuTtNE4uh26okp3z6XAgYw0CQbPT4eb57MuGqoyXas/3s0neX7uJYjq0ObCCZOs7tPddv/ZN2C5kgSDdot9+2y4X5B0153gBI1fzgvSkzkyrPBcnvbUqQbZ6u42Bbl6FoNnV7v6k6OW+y+Fv9lVWxlfD3npvX7hI+YBarwa5WlwuyAiZVgjyjroalAeEgvJkqxNv+njSO04qBck58igQpOx6gswgdjpcUQ33k6sUuoMd5YJk77Bm2lh1H+RM5DWrWlCa90yjMkHeUdcH5QFrCkrMUG272NONcxmoUlBYneQ5Z2cyqd8HmQvseVdwgsw0RA1X/93WeagexXwTvZ+y221zsNiduGFdn3j7Zr6TzmtQftTu8gKGlHXSWb5wSfPO5VqPvvUFZdmcIHnw/b82iiWaFbRpBKlR/ljd2EExD7INzZsHFSbstMXO/dzu1M2DdIv1Omk3zLs+KO+kU38eNL9cKx3m84E+GNWNoNWzb3UFDTJfUKKzWqROxV9+e/shr0Gp17rkrfr9yI2NeiZ9kGWhiez2aGiT+LvVdNhO7dQ41X+XGPm6ohWSM++oOefcC1guKFyqpMPBxGkKBA2uhr7JYIlsR7G8yY58QZd61jvdcXlQU7aJ1wf5F1q0erwraUntWAa3AFdc/nigpi5rczFVtfh+7dW0WJCtQd92hPCXLre7vX3TWE/UvMmMVfq2bj6WILc6uCNpUS9uj8xdnh1txM7nlmPTXa9bmZ3KCeLs7A+dnd6B2/3b7qZbY2S3f39r9l5PglGs4GEE6TZ+D8Zx0R+LRxMUDC5LE79h9ni81LdcHw0KAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQoBlBwtFIuOdEwyWioMcN9wygIAAFASgIQEEACgIsV6KxEAP9KfCqT6x2XFCyOpGO9CftKz5z2m1BszdSS2q+qlnxReBuC5puy5aVmm+TVXwqt9uCWIMQrg/Squ4d7kXAUQzAeRCAggDLlSj/qmDlN0s6Lsh9HSut+nJStwV5YxeH+TL0RNHAiWIZrEGIJJ//xH0Qn2pY7Nfbq39nVdcFPXa4ZwAFAe5YooSj2LMI9wygIAAFAbhYBYiFmxHdXawK/a8ABezwUkN4jqqpvVgVTdFUKe+BE2ReNVODxD+b4XkJUjce9kEVi9U4XAsFCe0H9SE1F6ttFFT810S4tgkSwrave3eN7RQkcjusQfO4PohNrBz2QYBl5kH1w7VRUI2ZdP1wLRRUZy1WP1zrBFVt1o4Srp5aLKiZcBQEwrVX0L1HslYLEhRUgl2LeRPpe+WqrYIam0u3X9A989RuQXXf6rgZVv729XYLQjUofz9xwZOx9gtaaMi+Fd3BGlR3FJtum7/I+CSCnuZZ0rLzoLH+0xRPI+h/jXB3QZntgxZHSMSow4LKdsSoP9/UOUFCeE0cnbLoj6y0VFAj77a2WVD0qpqanw9qp6Aa1P18UFcFPfGnO55aED6x/ueD2ieo1vscXa5BZqGKxvm6X2Zpm6C8bHi1+qSfD3oGNej+bylSEAXVE7T4yyxtE1S/D6oVrn2CsrqjWNcFNUBbBel3O2o8NuzsYtXrfRad39XFqumh8RtmXV5q1PoMcJcXq1lW47Fzp2tQLZ72yywvQFCHF6tNQUG1wlEQCEdBIBwFgXAUBMJREAhHQXNR2v1Uo0EoqFY4CgLhKAiEoyAQjoJAOAoC4SgIhOuuoM4+9qlJVx/71IVv2gM6/tgHwxqE4GMfBB/73BcKqhWuu4I4UVwMJ4qL4TAP4EQRwBqEqP1llqaouEiDQZsVhCeK7aPheVD7oCDAHQVVfZmlfbAGASgIQEGAhher7aPhxWr7aHip0T4aXqy2D9YgQMNPNdoHF6sAzoMAFASgIAAFASgIQEEACgI8jKDSqCJ4Idwzosw9sKiVKVGyKcoO3/lBxqLLNURRaPMivFQoKFSFcyWi1yKrEAQj1eJBBMVFtkbyawkR/C28MDW678HBly5IFNteOSIteiMyUp0rESaIq15w4RJ9y/MQgvKyCq/qhFnOIkFRfkRVwYQIzUcV1VTNQF8RZyzEYMFvwq4szLIn1A9b/O/+vqTrnIo6Ezcl4QRXZC00O9fA/D8WK7zU45WLbLy+/NtYD9hJ56/mfmvK/CboV6L0Zd2024yulm/oN/vMr+Rfjofqg6IOJoukRZ20l94mq2iBkZ4s0u/fjvADCzc/Hgfv+C1VlqYRXiPyriI8NXFfGvS+rvVVhK7u0OfN5q/Tnha0dBf0UH1QGDz6FYSuLuWbc6Wu6sG9qUKRNHQ11+YMz6oGRcGdnrJakjlXeeLFE6FYkIj3haOc1weN1I/BHcvQOCLMZywobGLzo3p1riJB84007NGKF3oUu8MTzwfqg6LgUT8sghst5kq1SNDcTDpKXzli6nmQamjL8WBNzCuIiHqZqImVlLNeDfJ76mLoKk9/Zx60D2oDFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBAAoCUBCAggAUBKAgAAUBKAhAQQAKAlAQgIIAFASgIAAFASgIQEEACgJQEICCABQEoCAABQEoCEBBgP8D/zDEboh/D2EAAAAASUVORK5CYII=" /><!-- --></p>
+</div>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

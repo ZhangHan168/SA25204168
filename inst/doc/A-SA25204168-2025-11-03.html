@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="BY SA25204168" />
+
+<meta name="date" content="2025-12-20" />
+
+<title>Homework-2025.11.03</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Homework-2025.11.03</h1>
+<h4 class="author">BY SA25204168</h4>
+<h4 class="date">2025-12-20</h4>
+
+
+
+<div id="question-10.3" class="section level2">
+<h2>Question 10.3</h2>
+<p>Implement the two-sample Cramér-von Mises test for equal
+distributions as a permutation test using (10.14). Apply the test to the
+data in Examples 10.1 and 10.2.</p>
+</div>
+<div id="answer-10.3" class="section level2">
+<h2>Answer 10.3</h2>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1525130 81.5    2733052 146.0  2733052 146.0
+## Vcells 2682097 20.5    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## --- 执行 Example 10.1 (chickwts: soybean vs linseed 均值差异检验) ---</code></pre>
+<pre><code>## 准备 &#39;chickwts&#39; 数据集：提取 &#39;soybean&#39; 和 &#39;linseed&#39; 组...
+## 样本 &#39;soybean&#39; 大小 n = 14
+## 样本 &#39;linseed&#39; 大小 m = 12</code></pre>
+<pre><code>## 观察到的均值差异 = 27.67857
+## 执行 9999 次置换...
+## 均值差异置换检验完成。</code></pre>
+<pre><code>## Example 10.1 推断结果已保存至 &#39;mean_diff_results_10_1.Rds&#39;。</code></pre>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1525474 81.5    2733052 146.0  2733052 146.0
+## Vcells 2683339 20.5    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 
+## ### Example 10.1 (chickwts: soybean vs linseed)
+## 
+## 
+## 
+## Table: 双样本 均值差异置换检验 结果 (Example 10.1 (chickwts: soybean vs linseed))
+## 
+## |统计量                   |   估计值|
+## |:------------------------|--------:|
+## |观察到的 均值差异 统计量 | 27.67857|
+## |置换检验 p 值            |  0.19960|
+## 
+## #### 结果评论
+## 
+## 1.  **观察到的 均值差异 统计量**: 基于原始样本计算出的 均值差异 为 27.67857。
+## 2.  **置换检验 p 值**: 通过 9999 次置换得到的 p 值为 0.1996。
+## 3.  **结论**: 由于 p 值大于常用的显著性水平 0.05，我们**未能拒绝零假设**。这表明没有足够的证据证明在 Example 10.1 (chickwts: soybean vs linseed) 中，两个组的 均值差异 存在显著差异。</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+<pre><code>## --- 执行 Example 10.2 (chickwts: soybean vs linseed K-S 检验) ---</code></pre>
+<pre><code>## 准备 &#39;chickwts&#39; 数据集：提取 &#39;soybean&#39; 和 &#39;linseed&#39; 组...
+## 样本 &#39;soybean&#39; 大小 n = 14
+## 样本 &#39;linseed&#39; 大小 m = 12</code></pre>
+<pre><code>## 观察到的 K-S 统计量 D = 0.29762
+## 执行 9999 次置换...
+## K-S 置换检验完成。</code></pre>
+<pre><code>## Example 10.2 推断结果已保存至 &#39;ks_results_10_2.Rds&#39;。</code></pre>
+<pre><code>##           used (Mb) gc trigger  (Mb) max used  (Mb)
+## Ncells 1526994 81.6    2733052 146.0  2733052 146.0
+## Vcells 2691856 20.6    8391671  64.1  8391671  64.1</code></pre>
+<pre><code>## 
+## ### Example 10.2 (chickwts: soybean vs linseed)
+## 
+## 
+## 
+## Table: 双样本 Kolmogorov-Smirnov 置换检验 结果 (Example 10.2 (chickwts: soybean vs linseed))
+## 
+## |统计量                |  估计值|
+## |:---------------------|-------:|
+## |观察到的 K-S D 统计量 | 0.29762|
+## |置换检验 p 值         | 0.47210|
+## 
+## #### 结果评论
+## 
+## 1.  **观察到的 K-S D 统计量**: 基于原始样本计算出的 K-S D 为 0.29762。
+## 2.  **置换检验 p 值**: 通过 9999 次置换得到的 p 值为 0.4721。
+## 3.  **结论**: 由于 p 值大于常用的显著性水平 0.05，我们**未能拒绝零假设**。这表明没有足够的证据证明在 Example 10.2 (chickwts: soybean vs linseed) 中，两个组的 K-S D 存在显著差异。</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

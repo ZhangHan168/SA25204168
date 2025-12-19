@@ -1,0 +1,23 @@
+Package: SA25204168
+Type: Package
+Title: A Package 
+Version: 0.0.1
+Date: 2025-12-16
+Authors@R: person("Han", "Zhang", role = c("aut", "cre"), email =
+        "SA25204168@Mail.USTC.edu.cn")
+Description: A collection of R and Rcpp functions developed for the 
+ Statistical Computing course. This package includes high-performance 
+ implementations of matrix multiplication using分块 (blocked) algorithms, 
+ penalized regression models such as Lasso and debiased Lasso, 
+ and various MCMC sampling methods including Gibbs and Metropolis-Hastings 
+ algorithms. It also contains a series of vignettes documenting 
+ homework assignments and simulation studies conducted throughout 
+ the semester.
+License: GPL (>= 2)
+Imports: Rcpp, stats,glmnet,utils,MASS
+Suggests: knitr, rmarkdown,microbenchmark,rbenchmark,ggplot2,DAAG, boot, bootstrap, dplyr, foreach, doParallel, moments, flare
+LinkingTo: Rcpp
+RoxygenNote: 7.3.3
+Roxygen: list(markdown = TRUE)
+Encoding: UTF-8
+VignetteBuilder: knitr

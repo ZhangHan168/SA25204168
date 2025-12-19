@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="BY SA25204168" />
+
+<meta name="date" content="2025-12-20" />
+
+<title>Homework-2025.11.24</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Homework-2025.11.24</h1>
+<h4 class="author">BY SA25204168</h4>
+<h4 class="date">2025-12-20</h4>
+
+
+
+<div id="question-6" class="section level2">
+<h2>Question 6</h2>
+<p>Implement a combination of Map() and vapply() to create an lapply()
+variant that iterates in parallel over all of its inputs and stores its
+outputs in a vector (or a matrix). What arguments should the function
+take?</p>
+</div>
+<div id="answer" class="section level2">
+<h2>Answer</h2>
+<div id="测试1简单向量输出" class="section level4">
+<h4>2.1. 测试1：简单向量输出</h4>
+<pre><code>## --- 测试1：简单向量输出 ---</code></pre>
+<pre><code>## [1] 11 13 15 17 19</code></pre>
+<pre><code>## [1] &quot;numeric&quot;</code></pre>
+</div>
+<div id="测试2矩阵输出" class="section level4">
+<h4>测试2：矩阵输出</h4>
+<pre><code>## 
+## --- 测试2：矩阵输出 ---</code></pre>
+<pre><code>##      [,1] [,2] [,3] [,4] [,5]
+## sum    11   13   15   17   19
+## prod   10   22   36   52   70</code></pre>
+<pre><code>## [1] &quot;matrix&quot; &quot;array&quot;</code></pre>
+</div>
+<div id="测试3使用-paste-函数" class="section level4">
+<h4>测试3：使用 <code>paste</code> 函数</h4>
+<pre><code>## 
+## --- 测试3：字符输出 ---</code></pre>
+<pre><code>## [1] &quot;A-1&quot; &quot;B-2&quot; &quot;C-3&quot;</code></pre>
+<pre><code>## [1] &quot;character&quot;</code></pre>
+</div>
+<div id="健壮性测试1输入长度不匹配" class="section level4">
+<h4>健壮性测试1：输入长度不匹配</h4>
+<pre><code>## 
+## --- 健壮性测试1：输入长度不匹配 ---</code></pre>
+<pre><code>## Error in vapply_map(FUN = `+`, FUN.VALUE = numeric(1), 1:5, 1:3): All arguments in &#39;...&#39; must have the same length.</code></pre>
+</div>
+<div id="健壮性测试2输出类型与模板不匹配" class="section level4">
+<h4>健壮性测试2：输出类型与模板不匹配</h4>
+<pre><code>## 
+## --- 健壮性测试2：输出与模板不匹配 ---</code></pre>
+<pre><code>## Error in vapply(seq_len(n), function(i) {: values must be type &#39;double&#39;,
+##  but FUN(X[[1]]) result is type &#39;character&#39;</code></pre>
+</div>
+</div>
+<div id="question-4" class="section level2">
+<h2>Question 4</h2>
+<p>Make a faster version of chisq. test() that only computes the
+chi-square test statistic when the input is two numeric vectors with no
+missing values. You can try simplifying chisq. test() or by coding from
+the mathematical definition (<a href="http://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test" class="uri">http://en.wikipedia.org/wiki/Pearson%27s_chi-squared_test</a>).</p>
+</div>
+<div id="answer-1" class="section level2">
+<h2>Answer</h2>
+<p>根据皮尔逊卡方检验的定义，其统计量 <span class="math inline">\(X^2\)</span> 的计算公式为：</p>
+<p><span class="math display">\[ X^2 = \sum_{i=1}^{r} \sum_{j=1}^{c}
+\frac{(O_{ij} - E_{ij})^2}{E_{ij}} \]</span></p>
+<p>其中： <span class="math inline">\(O_{ij}\)</span>
+是在列联表（contingency table）第 <span class="math inline">\(i\)</span>
+行、第 <span class="math inline">\(j\)</span>
+列的<strong>观测频数</strong>。 <span class="math inline">\(E_{ij}\)</span>
+是对应的<strong>期望频数</strong>。</p>
+<p>期望频数 <span class="math inline">\(E_{ij}\)</span>
+的计算公式为：</p>
+<p><span class="math display">\[ E_{ij} = \frac{(\text{第 } i \text{
+行的总频数}) \times (\text{第 } j \text{ 列的总频数})}{\text{总样本量 }
+N} \]</span></p>
+<pre><code>## Warning: package &#39;microbenchmark&#39; was built under R version 4.5.2</code></pre>
+<pre><code>## --- 场景1: 小规模数据 (N=1,000, 4x5 表) ---</code></pre>
+<pre><code>## Unit: microseconds
+##  expr min     lq    mean median     uq    max neval
+##  fast 263 280.45 377.529 290.35 312.90 7078.2   100
+##  base 424 440.45 491.379 454.05 476.85 2058.1   100</code></pre>
+<pre><code>## 
+## 
+## --- 场景2: 中等规模数据 (N=100,000, 10x10 表) ---</code></pre>
+<pre><code>## Unit: milliseconds
+##  expr    min     lq     mean  median     uq     max neval
+##  fast 5.3091 5.4325 6.206994 5.74135 6.3187 12.8673    50
+##  base 8.1486 8.5202 9.778030 8.95105 9.8877 17.5911    50</code></pre>
+<pre><code>## 
+## 
+## --- 场景3: 大规模数据 (N=1,000,000, 20x20 表) ---</code></pre>
+<pre><code>## Unit: milliseconds
+##  expr     min       lq      mean   median      uq      max neval
+##  fast 57.1269 59.69625  66.48489 61.35185 64.5232 159.7205    20
+##  base 83.8385 89.42005 102.48613 92.67275 96.9825 196.0766    20</code></pre>
+<p>通过图表更直观地展示这种差异。以中等规模数据为例：</p>
+<pre><code>## Warning: `aes_string()` was deprecated in ggplot2 3.0.0.
+## ℹ Please use tidy evaluation idioms with `aes()`.
+## ℹ See also `vignette(&quot;ggplot2-in-packages&quot;)` for more information.
+## ℹ The deprecated feature was likely used in the microbenchmark package.
+##   Please report the issue at
+##   &lt;https://github.com/joshuaulrich/microbenchmark/issues/&gt;.
+## This warning is displayed once every 8 hours.
+## Call `lifecycle::last_lifecycle_warnings()` to see where this warning was
+## generated.</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+</div>
+<div id="question5" class="section level2">
+<h2>Question5</h2>
+<p>Can you make a faster version of table() for the case of an input of
+two integer vectors with no missing values? Can you use it to speed up
+your chi-square test?</p>
+</div>
+<div id="answer-2" class="section level2">
+<h2>Answer</h2>
+<div id="section" class="section level4">
+<h4></h4>
+</div>
+<div id="section-1" class="section level4">
+<h4></h4>
+<p>生成一些用于测试的大样本数据。我们将创建两个整数向量 <code>x</code>
+和 <code>y</code>，每个向量包含 100 万个范围在 1 到 20 之间的整数。</p>
+<pre><code>##  int [1:1000000] 15 19 14 3 10 18 11 5 20 14 ...</code></pre>
+<pre><code>##  int [1:1000000] 13 4 13 13 1 20 4 10 16 6 ...</code></pre>
+</div>
+<div id="开发更快的-table-替代方案" class="section level4">
+<h4>3. 开发更快的 <code>table()</code> 替代方案</h4>
+</div>
+<div id="性能基准测试" class="section level4">
+<h4>4. 性能基准测试</h4>
+<pre><code>## [1] &quot;Attributes: &lt; Names: 1 string mismatch &gt;&quot;                            
+## [2] &quot;Attributes: &lt; Length mismatch: comparison on first 1 components &gt;&quot;   
+## [3] &quot;Attributes: &lt; Component 1: Modes: character, numeric &gt;&quot;              
+## [4] &quot;Attributes: &lt; Component 1: Lengths: 1, 2 &gt;&quot;                          
+## [5] &quot;Attributes: &lt; Component 1: target is character, current is numeric &gt;&quot;
+## [6] &quot;target is table, current is matrix&quot;</code></pre>
+<pre><code>## Unit: milliseconds
+##        expr      min       lq      mean   median       uq      max neval
+##  Base_Table  55.0579  57.9043  76.70946  61.0083  65.0812 165.4286    25
+##    Matrix_R 187.3267 192.5063 213.62656 195.1006 202.3844 371.4812    25</code></pre>
+</div>
+<div id="加速卡方检验-chisq.test" class="section level4">
+<h4>5. 加速卡方检验 (<code>chisq.test</code>)</h4>
+<pre><code>## Unit: milliseconds
+##            expr      min       lq     mean   median       uq      max neval
+##  Standard_Chisq  82.8768  90.8967 115.0630  93.6416  99.1119 209.8765    25
+##      Fast_Chisq 187.9510 192.8426 208.4677 195.4396 201.9037 307.7439    25</code></pre>
+</div>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

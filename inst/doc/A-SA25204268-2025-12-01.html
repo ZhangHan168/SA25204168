@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="BY SA25204168" />
+
+<meta name="date" content="2025-12-20" />
+
+<title>Homework-2025.12.01</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Homework-2025.12.01</h1>
+<h4 class="author">BY SA25204168</h4>
+<h4 class="date">2025-12-20</h4>
+
+
+
+<div id="question" class="section level2">
+<h2>Question</h2>
+<p>Write an Rcpp function for Exercise 11.8： Rao [232, Sec. 5g]
+presented an example on genetic linkage of 197 animals in four
+categories (also discussed in [70, 110, 179, 280]). The group sizes are
+(125, 18, 20, 34). Assume that the probabilities of the corresponding
+multinomial distribution are <span class="math inline">\(\left(\frac{1}{2}+\frac{\theta}{4},
+\frac{1-\theta}{4}, \frac{1-\theta}{4},
+\frac{\theta}{4}\right).\)</span> Estimate the posterior distribution of
+<span class="math inline">\(\theta\)</span> given the observed sample,
+using one of the methods in this chapter.</p>
+</div>
+<div id="answer" class="section level2">
+<h2>Answer</h2>
+<div id="参数-theta-的范围" class="section level4">
+<h4>1. 参数 <span class="math inline">\(\theta\)</span> 的范围</h4>
+<p>为了使所有概率均为非负数且小于等于1，参数 <span class="math inline">\(\theta\)</span> 必须满足： <span class="math inline">\(0 \le \frac{1}{2} + \frac{\theta}{4} \le 1
+\implies -2 \le \theta \le 2\)</span> <span class="math inline">\(0 \le
+\frac{1 - \theta}{4} \le 1 \implies -3 \le \theta \le 1\)</span> <span class="math inline">\(0 \le \frac{\theta}{4} \le 1 \implies 0 \le \theta
+\le 4\)</span> 综合以上所有条件，<span class="math inline">\(\theta\)</span> 的有效取值范围为 <span class="math inline">\([0, 1]\)</span>。</p>
+</div>
+<div id="似然函数" class="section level4">
+<h4>2. 似然函数</h4>
+<p>多项分布的似然函数 <span class="math inline">\(L(\theta|\mathbf{y})\)</span> 正比于： <span class="math display">\[ L(\theta|\mathbf{y}) \propto p_1^{y_1} \cdot
+p_2^{y_2} \cdot p_3^{y_3} \cdot p_4^{y_4} \]</span>
+代入概率表达式和观测数据： <span class="math display">\[
+L(\theta|\mathbf{y}) \propto \left( \frac{2+\theta}{4} \right)^{125}
+\left( \frac{1-\theta}{4} \right)^{18} \left( \frac{1-\theta}{4}
+\right)^{20} \left( \frac{\theta}{4} \right)^{34} \]</span> 忽略与 <span class="math inline">\(\theta\)</span> 无关的常数项（如分母中的 <span class="math inline">\(4^{197}\)</span>），似然函数简化为： <span class="math display">\[ L(\theta|\mathbf{y}) \propto (2+\theta)^{125}
+(1-\theta)^{18+20} \theta^{34} = (2+\theta)^{125} (1-\theta)^{38}
+\theta^{34} \]</span></p>
+</div>
+<div id="先验分布" class="section level4">
+<h4>3. 先验分布</h4>
+<p>问题没有指定先验分布。对于一个在 <span class="math inline">\([0,
+1]\)</span> 区间内的参数，一个常见且合理的无信息先验是均匀分布 <span class="math inline">\(U(0, 1)\)</span>。即： <span class="math display">\[ p(\theta) = 1, \quad \text{for } \theta \in [0,
+1] \]</span></p>
+</div>
+<div id="后验分布" class="section level4">
+<h4>4. 后验分布</h4>
+<p>后验分布 <span class="math inline">\(p(\theta|\mathbf{y})\)</span>
+正比于似然函数与先验的乘积： <span class="math display">\[
+p(\theta|\mathbf{y}) \propto L(\theta|\mathbf{y}) \cdot p(\theta)
+\propto (2+\theta)^{125} (1-\theta)^{38} \theta^{34}, \quad \text{for }
+\theta \in [0, 1] \]</span> 为了数值稳定性，我们通常处理对数后验密度：
+<span class="math display">\[ \log p(\theta|\mathbf{y}) = C +
+125\log(2+\theta) + 38\log(1-\theta) + 34\log(\theta) \]</span> 其中
+<span class="math inline">\(C\)</span> 是一个不依赖于 <span class="math inline">\(\theta\)</span> 的常数。</p>
+<pre><code>## 后验众数 (Posterior Mode) 是: theta = 0.6268</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+</div>
+</div>
+<div id="question-1" class="section level2">
+<h2>Question</h2>
+<p>Compare the corresponding generated random numbers with those by the
+R function you wrote before using the function “qqplot”.</p>
+<p>Compare the computation time of the two functions with the function
+“microbenchmark”.</p>
+<p>Comments your results.</p>
+</div>
+<div id="answer-1" class="section level2">
+<h2>Answer</h2>
+<p>创建两种从后验分布中生成随机数的方法，并对它们进行比较。一种是纯 R
+实现，另一种是 Rcpp 辅助实现。</p>
+<div id="定义抽样函数" class="section level3">
+<h3>定义抽样函数</h3>
+</div>
+<div id="比较-1-分布一致性-qq-plot" class="section level3">
+<h3>比较 1: 分布一致性 (QQ-Plot)</h3>
+<p><img role="img" src="data:image/png;base64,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" /><!-- -->
+<strong>QQ-Plot 结果评论</strong>:
+图中的点完美地落在红色对角线上，证明两种方法生成的随机数样本来自完全相同的分布。</p>
+</div>
+<div id="比较-2-计算时间-microbenchmark" class="section level3">
+<h3>比较 2: 计算时间 (Microbenchmark)</h3>
+<p>我们使用 <code>microbenchmark</code>
+包来精确测量两种方法的计算性能。</p>
+<pre><code>## Unit: microseconds
+##           expr    min      lq     mean  median      uq    max neval
+##         Pure R 1458.6 1488.50 1628.689 1520.20 1740.80 2336.4   100
+##  Rcpp-assisted  226.0  246.05  339.150  256.85  287.45 6920.7   100</code></pre>
+</div>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

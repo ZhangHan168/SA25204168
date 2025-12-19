@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="author" content="BY SA25204168" />
+
+<meta name="date" content="2025-12-20" />
+
+<title>Homework-2025.11.17</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+</style>
+
+
+
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+#TOC {
+clear: both;
+margin: 0 0 10px 10px;
+padding: 4px;
+width: 400px;
+border: 1px solid #CCCCCC;
+border-radius: 5px;
+background-color: #f6f6f6;
+font-size: 13px;
+line-height: 1.3;
+}
+#TOC .toctitle {
+font-weight: bold;
+font-size: 15px;
+margin-left: 5px;
+}
+#TOC ul {
+padding-left: 40px;
+margin-left: -1.5em;
+margin-top: 5px;
+margin-bottom: 5px;
+}
+#TOC ul ul {
+margin-left: -2em;
+}
+#TOC li {
+line-height: 16px;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+
+code > span.kw { color: #555; font-weight: bold; } 
+code > span.dt { color: #902000; } 
+code > span.dv { color: #40a070; } 
+code > span.bn { color: #d14; } 
+code > span.fl { color: #d14; } 
+code > span.ch { color: #d14; } 
+code > span.st { color: #d14; } 
+code > span.co { color: #888888; font-style: italic; } 
+code > span.ot { color: #007020; } 
+code > span.al { color: #ff0000; font-weight: bold; } 
+code > span.fu { color: #900; font-weight: bold; } 
+code > span.er { color: #a61717; background-color: #e3d2d2; } 
+</style>
+
+
+
+
+</head>
+
+<body>
+
+
+
+
+<h1 class="title toc-ignore">Homework-2025.11.17</h1>
+<h4 class="author">BY SA25204168</h4>
+<h4 class="date">2025-12-20</h4>
+
+
+
+<div id="question-11.4" class="section level2">
+<h2>Question 11.4</h2>
+<p>Refer to the Bayesian prediction application in Example 11.3, with
+the Geometric(<span class="math inline">\(p\)</span>) survival model.
+Prove that the derived parameter <span class="math inline">\(\psi(p) =
+\frac{p}{1-p}\)</span> does not depend on attained age of the individual
+in this model. (This is not true in general for other models.)</p>
+</div>
+<div id="answer-11.4" class="section level2">
+<h2>Answer 11.4</h2>
+<div id="证明" class="section level3">
+<h3>证明</h3>
+<p>使用几何模型来为机器部件的寿命建模，一个部件在每个时间周期以概率
+<span class="math inline">\(p\)</span>存活，以概率 <span class="math inline">\(1-p\)</span> 失效。其寿命 <span class="math inline">\(T\)</span>（定义为失效前成功存活的周期数）的概率密度函数为：</p>
+<p><span class="math display">\[ P(T=k) = p^k(1-p), \quad k=0, 1, 2,
+\dots \]</span></p>
+<p>期望寿命为 <span class="math inline">\(E[T] =
+\frac{p}{1-p}\)</span>。</p>
+<p>需要证明，该模型的期望未来寿命（或称平均剩余寿命）<span class="math inline">\(\psi(p) = \frac{p}{1-p}\)</span>
+与其已达年龄无关。即：</p>
+<p><span class="math display">\[ E[T-a | T \ge a] = E[T] = \frac{p}{1-p}
+\]</span></p>
+<p>其中<span class="math inline">\(a\)</span>是部件已经存活的周期数。这个性质也被称为“无记忆性”。</p>
+<p><span class="math display">\[ P(T \ge a) = \sum_{k=a}^{\infty} P(T=k)
+= \sum_{k=a}^{\infty} p^k(1-p) = (1-p) \sum_{k=a}^{\infty} p^k
+\]</span></p>
+<p>这是一个等比数列求和：</p>
+<p><span class="math display">\[ \sum_{k=a}^{\infty} p^k =
+\frac{p^a}{1-p} \]</span></p>
+<p>因此：</p>
+<p><span class="math display">\[ P(T \ge a) = (1-p) \frac{p^a}{1-p} =
+p^a \]</span></p>
+<p>利用无记忆性的表达：<span class="math inline">\(P(T \ge a+k | T \ge
+a) = P(T \ge k)\)</span>。</p>
+<p><span class="math display">\[
+\begin{align*}
+P(T \ge a+k | T \ge a) &amp;= \frac{P(T \ge a+k \text{ , } T \ge a)}{P(T
+\ge a)} \\
+&amp;= \frac{P(T \ge a+k)}{P(T \ge a)} \\
+&amp;= \frac{p^{a+k}}{p^a} \\
+&amp;= p^k
+\end{align*}
+\]</span></p>
+<p>而 <span class="math inline">\(P(T \ge k) = p^k\)</span>，因此 <span class="math inline">\(P(T \ge a+k | T \ge a) = P(T \ge k)\)</span>。</p>
+<p>结果表明，一个已经存活了 <span class="math inline">\(a\)</span>个周期的部件，其<strong>剩余寿命</strong>的分布与一个全新部件的寿命分布完全相同。因此，它们的期望寿命也必然相同。</p>
+<p><span class="math display">\[ E[T-a | T \ge a] = E[T] = \frac{p}{1-p}
+\]</span></p>
+<p>这就证明了期望未来寿命不依赖于已达年龄 <span class="math inline">\(a\)</span>。</p>
+</div>
+<div id="模拟研究" class="section level3">
+<h3>模拟研究</h3>
+<pre><code>## 理论上的平均剩余寿命 (p / (1-p)): 19 
+## 
+## 
+## 
+## Table: 模拟的平均剩余寿命 (MRL) vs. 理论值
+## 
+## | 已达年龄(a)| 模拟的MRL| 幸存者数量| 理论MRL|
+## |-----------:|---------:|----------:|-------:|
+## |           0|   18.9944|    1000000|      19|
+## |           5|   18.9716|     774558|      19|
+## |          10|   18.9692|     599144|      19|
+## |          20|   18.9270|     359046|      19|
+## |          50|   18.9882|      76554|      19|
+## |          70|   18.8521|      27550|      19|
+## |         100|   18.4735|       5897|      19|</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+</div>
+</div>
+<div id="question-14.1" class="section level2">
+<h2>Question 14.1</h2>
+<p>Use the simplex algorithm to solve the following problem: Minimize
+<span class="math inline">\(4x + 2y + 9z\)</span> subject to <span class="math display">\[
+\begin{align*}
+2x + y + z &amp;\leq 2 \\
+x - y + 3z &amp;\leq 3 \\
+x &amp;\geq 0, \, y \geq 0, \, z \geq 0.
+\end{align*}
+\]</span></p>
+</div>
+<div id="answer-14.1" class="section level2">
+<h2>Answer 14.1</h2>
+<pre><code>## 
+## === 手动实现单纯形法结果 ===</code></pre>
+<pre><code>## 迭代次数： 3</code></pre>
+<pre><code>## 最优解：</code></pre>
+<pre><code>## x = 0.0000</code></pre>
+<pre><code>## y = 0.7500</code></pre>
+<pre><code>## z = 1.2500</code></pre>
+<pre><code>## 目标函数最小值：12.7500</code></pre>
+<div id="手动计算" class="section level3">
+<h3>手动计算</h3>
+<div id="标准化问题" class="section level4">
+<h4><strong>1：标准化问题</strong></h4>
+<p>原问题为<strong>最小化</strong> <span class="math inline">\(4x + 2y +
+9z\)</span>，约束引入松弛变量 <span class="math inline">\(s_1, s_2 \geq
+0\)</span>，转化为标准形式：<br />
+<span class="math display">\[
+\begin{cases}
+2x + y + z + s_1 = 2 \\
+x - y + 3z + s_2 = 3 \\
+x, y, z, s_1, s_2 \geq 0
+\end{cases}
+\]</span><br />
+目标函数：<span class="math inline">\(\min \, 4x + 2y + 9z + 0s_1 +
+0s_2\)</span></p>
+</div>
+<div id="初始单纯形表" class="section level4">
+<h4><strong>2：初始单纯形表</strong></h4>
+<p>基变量为 <span class="math inline">\(s_1, s_2\)</span>：</p>
+<table style="width:100%;">
+<colgroup>
+<col width="12%" />
+<col width="13%" />
+<col width="13%" />
+<col width="13%" />
+<col width="16%" />
+<col width="16%" />
+<col width="12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>基变量</th>
+<th><span class="math inline">\(x\)</span></th>
+<th><span class="math inline">\(y\)</span></th>
+<th><span class="math inline">\(z\)</span></th>
+<th><span class="math inline">\(s_1\)</span></th>
+<th><span class="math inline">\(s_2\)</span></th>
+<th>常数项</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(s_1\)</span></td>
+<td>2</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(s_2\)</span></td>
+<td>1</td>
+<td>-1</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr class="odd">
+<td><strong>目标系数</strong></td>
+<td>4</td>
+<td>2</td>
+<td>9</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="第一次迭代进基出基" class="section level4">
+<h4><strong>3：第一次迭代（进基/出基）</strong></h4>
+<ul>
+<li>进基变量：目标行最大正系数对应 <span class="math inline">\(z\)</span>（系数9）。<br />
+</li>
+<li>出基变量：计算 <span class="math inline">\(\frac{\text{常数项}}{\text{z列正系数}}\)</span>，最小比值为
+<span class="math inline">\(\frac{3}{3}=1\)</span>，对应 <span class="math inline">\(s_2\)</span>。</li>
+</ul>
+<p>以 <span class="math inline">\(z\)</span> 列 <span class="math inline">\(s_2\)</span> 行的“3”为枢轴旋转，更新表：</p>
+<table style="width:100%;">
+<colgroup>
+<col width="12%" />
+<col width="13%" />
+<col width="13%" />
+<col width="13%" />
+<col width="16%" />
+<col width="16%" />
+<col width="12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>基变量</th>
+<th><span class="math inline">\(x\)</span></th>
+<th><span class="math inline">\(y\)</span></th>
+<th><span class="math inline">\(z\)</span></th>
+<th><span class="math inline">\(s_1\)</span></th>
+<th><span class="math inline">\(s_2\)</span></th>
+<th>常数项</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(s_1\)</span></td>
+<td>5/3</td>
+<td>4/3</td>
+<td>0</td>
+<td>1</td>
+<td>-1/3</td>
+<td>1</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(z\)</span></td>
+<td>1/3</td>
+<td>-1/3</td>
+<td>1</td>
+<td>0</td>
+<td>1/3</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td><strong>目标系数</strong></td>
+<td>1</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>-3</td>
+<td>-9</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="第二次迭代进基出基" class="section level4">
+<h4><strong>4：第二次迭代（进基/出基）</strong></h4>
+<ul>
+<li>进基变量：目标行最大正系数对应 <span class="math inline">\(y\)</span>（系数5）。<br />
+</li>
+<li>出基变量：计算 <span class="math inline">\(\frac{\text{常数项}}{\text{y列正系数}}\)</span>，最小比值为
+<span class="math inline">\(\frac{1}{4/3}=\frac{3}{4}\)</span>，对应
+<span class="math inline">\(s_1\)</span>。</li>
+</ul>
+<p>以 <span class="math inline">\(y\)</span> 列 <span class="math inline">\(s_1\)</span> 行的“4/3”为枢轴旋转，更新表：</p>
+<table style="width:100%;">
+<colgroup>
+<col width="12%" />
+<col width="13%" />
+<col width="13%" />
+<col width="13%" />
+<col width="16%" />
+<col width="16%" />
+<col width="12%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>基变量</th>
+<th><span class="math inline">\(x\)</span></th>
+<th><span class="math inline">\(y\)</span></th>
+<th><span class="math inline">\(z\)</span></th>
+<th><span class="math inline">\(s_1\)</span></th>
+<th><span class="math inline">\(s_2\)</span></th>
+<th>常数项</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><span class="math inline">\(y\)</span></td>
+<td>5/4</td>
+<td>1</td>
+<td>0</td>
+<td>3/4</td>
+<td>-1/4</td>
+<td>3/4</td>
+</tr>
+<tr class="even">
+<td><span class="math inline">\(z\)</span></td>
+<td>3/4</td>
+<td>0</td>
+<td>1</td>
+<td>1/4</td>
+<td>1/4</td>
+<td>5/4</td>
+</tr>
+<tr class="odd">
+<td><strong>目标系数</strong></td>
+<td>-21/4</td>
+<td>0</td>
+<td>0</td>
+<td>-15/4</td>
+<td>-7/4</td>
+<td>-51/4</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div id="最优解与最优值" class="section level4">
+<h4><strong>最优解与最优值</strong></h4>
+<p>目标行系数均非正，迭代终止：<br />
+基变量：<span class="math inline">\(y = \frac{3}{4}\)</span>，<span class="math inline">\(z = \frac{5}{4}\)</span><br />
+非基变量：<span class="math inline">\(x = 0\)</span>，<span class="math inline">\(s_1 = 0\)</span>，<span class="math inline">\(s_2
+= 0\)</span></p>
+<p>最优值：<span class="math inline">\(4×0 + 2×\frac{3}{4} +
+9×\frac{5}{4} = \frac{51}{4} = 12.75\)</span></p>
+</div>
+</div>
+<div id="最终结果" class="section level3">
+<h3>最终结果</h3>
+<p>最优解：<span class="math inline">\(\boxed{x=0,\ y=\frac{3}{4},\
+z=\frac{5}{4}}\)</span><br />
+最优值：<span class="math inline">\(\boxed{\frac{51}{4}}\)</span></p>
+</div>
+</div>
+<div id="question-课后习题" class="section level2">
+<h2>Question 课后习题</h2>
+<p>设 <span class="math inline">\(X_1, \dots, X_n \stackrel{iid}{\sim}
+Exp(\lambda)\)</span>，因为某种原因，只知道 <span class="math inline">\(X_i\)</span> 落在区间 <span class="math inline">\((u_i, v_i)\)</span>，其中 <span class="math inline">\(u_i &lt; v_i\)</span> 非随机—— 区间删失数据。</p>
+<ol style="list-style-type: decimal">
+<li><p>试分别直接极大化观测数据的似然函数与采用EM算法求解<span class="math inline">\(\lambda\)</span>的MLE（N-R），证明EM算法收敛于观测数据的MLE，且收敛有线性速度。</p></li>
+<li><p>设<span class="math inline">\((u_i, v_i),
+i=1,\dots,n(=10)\)</span>的观测值为(11,12),(8,9),(27,28),(13,14)
+(16,17),(0,1),(23,24),(10,11),(24,25),(2,3)试分别编程实现上述两种算法并比较结果。</p></li>
+<li><p>数值比较两个算法的收敛速度。</p></li>
+</ol>
+</div>
+<div id="answer" class="section level2">
+<h2>Answer</h2>
+<div id="mle与em算法" class="section level3">
+<h3>(1) MLE与EM算法</h3>
+<div id="一似然函数与直接极大化" class="section level4">
+<h4>一、似然函数与直接极大化</h4>
+<p>设 <span class="math inline">\(X_1,\dots,X_n \stackrel{iid}{\sim}
+\text{Exp}(\lambda)\)</span>，其概率密度函数（pdf）为 <span class="math inline">\(f(x|\lambda) = \lambda e^{-\lambda
+x}\)</span>（<span class="math inline">\(x \geq 0\)</span>），分布函数为
+<span class="math inline">\(F(x|\lambda) = 1 - e^{-\lambda
+x}\)</span>。</p>
+<p>对于区间删失数据 <span class="math inline">\((u_i, v_i)\)</span>，第
+<span class="math inline">\(i\)</span>
+个观测的<strong>似然贡献</strong>为 <span class="math inline">\(X_i \in
+(u_i, v_i)\)</span> 的概率：<br />
+<span class="math display">\[
+L_i(\lambda) = P(u_i &lt; X_i &lt; v_i | \lambda) = F(v_i|\lambda) -
+F(u_i|\lambda) = e^{-\lambda u_i} - e^{-\lambda v_i}
+\]</span></p>
+</div>
+<div id="对数似然函数" class="section level4">
+<h4>1. 对数似然函数</h4>
+<p>总对数似然函数为各观测贡献之和：<br />
+<span class="math display">\[
+\ell(\lambda) = \sum_{i=1}^n \ln\left(e^{-\lambda u_i} - e^{-\lambda
+v_i}\right) = \sum_{i=1}^n \ln\left(e^{-\lambda u_i}\left(1 -
+e^{-\lambda (v_i - u_i)}\right)\right) = -\lambda \sum_{i=1}^n u_i +
+\sum_{i=1}^n \ln\left(1 - e^{-\lambda (v_i - u_i)}\right)
+\]</span></p>
+</div>
+<div id="score函数与fisher信息" class="section level4">
+<h4>2. score函数与Fisher信息</h4>
+<p>一阶导数（score函数）：对 <span class="math inline">\(\lambda\)</span> 求导得<br />
+<span class="math display">\[
+  U(\lambda) = \ell&#39;(\lambda) = -\sum_{i=1}^n u_i + \sum_{i=1}^n
+\frac{(v_i - u_i)e^{-\lambda (v_i - u_i)}}{1 - e^{-\lambda (v_i - u_i)}}
+  \]</span><br />
+令 <span class="math inline">\(U(\lambda) =
+0\)</span>，即得似然方程：<br />
+<span class="math display">\[
+  \sum_{i=1}^n u_i = \sum_{i=1}^n \frac{(v_i - u_i)e^{-\lambda (v_i -
+u_i)}}{1  e^{-\lambda (v_i - u_i)}} \tag{1}
+  \]</span></p>
+<p>二阶导数（负Fisher信息）：对 <span class="math inline">\(U(\lambda)\)</span> 求导得<br />
+<span class="math display">\[
+  \ell&#39;&#39;(\lambda) = -\sum_{i=1}^n \frac{(v_i - u_i)^2
+e^{-\lambda (v_i - u_i)}}{\left(1 - e^{-\lambda (v_i - u_i)}\right)^2}
+&lt; 0
+  \]</span><br />
+由于 <span class="math inline">\(\ell&#39;&#39;(\lambda) &lt;
+0\)</span>，对数似然函数严格凹，似然方程（1）有唯一解，即<strong>唯一MLE</strong>
+<span class="math inline">\(\hat{\lambda}_{\text{MLE}}\)</span>。</p>
+</div>
+<div id="牛顿-拉夫逊n-r法求解" class="section level4">
+<h4>3. 牛顿-拉夫逊（N-R）法求解</h4>
+<p>N-R迭代公式为：<br />
+<span class="math display">\[
+\lambda^{(k+1)} = \lambda^{(k)} -
+\frac{U(\lambda^{(k)})}{\ell&#39;&#39;(\lambda^{(k)})}
+\]</span><br />
+其中初始值可取 <span class="math inline">\(\lambda^{(0)} =
+\frac{n}{\sum_{i=1}^n \frac{u_i +
+v_i}{2}}\)</span>（基于区间中点的矩估计），迭代至 <span class="math inline">\(|\lambda^{(k+1)} - \lambda^{(k)}| &lt;
+\epsilon\)</span>（如 <span class="math inline">\(\epsilon =
+10^{-8}\)</span>）停止。</p>
+</div>
+<div id="二em算法" class="section level4">
+<h4>二、EM算法</h4>
+<p>区间删失数据属于<strong>不完全数据</strong>：完全数据为 <span class="math inline">\(X = (X_1,\dots,X_n)\)</span>，不完全数据为 <span class="math inline">\(Y = \{(u_i, v_i)\}_{i=1}^n\)</span>。</p>
+</div>
+<div id="完全数据的对数似然" class="section level4">
+<h4>1. 完全数据的对数似然</h4>
+<p><span class="math display">\[
+\ell_c(\lambda|X) = \sum_{i=1}^n \ln\left(\lambda e^{-\lambda
+X_i}\right) = n\ln\lambda - \lambda \sum_{i=1}^n X_i
+\]</span></p>
+</div>
+<div id="e步计算q函数" class="section level4">
+<h4>2. E步：计算Q函数</h4>
+<p>Q函数定义为“给定不完全数据 <span class="math inline">\(Y\)</span>
+和当前参数 <span class="math inline">\(\lambda^{(k)}\)</span>
+时，完全数据对数似然的期望”：<br />
+<span class="math display">\[
+Q(\lambda|\lambda^{(k)}) = \mathbb{E}\left[\ell_c(\lambda|X) | Y,
+\lambda^{(k)}\right] = n\ln\lambda - \lambda \sum_{i=1}^n
+\mathbb{E}\left[X_i | u_i &lt; X_i &lt; v_i, \lambda^{(k)}\right]
+\]</span></p>
+<p>关键是计算条件期望 <span class="math inline">\(\mathbb{E}[X_i | u_i
+&lt; X_i &lt; v_i, \lambda]\)</span>（记为 <span class="math inline">\(\mu_i(\lambda)\)</span>）。对指数分布，条件pdf为：<br />
+<span class="math display">\[
+f(x|u_i &lt; x &lt; v_i, \lambda) = \frac{\lambda e^{-\lambda
+x}}{e^{-\lambda u_i} - e^{-\lambda v_i}} \quad (u_i &lt; x &lt; v_i)
+\]</span><br />
+积分得条件期望：<br />
+<span class="math display">\[
+\mu_i(\lambda) = \mathbb{E}[X_i | u_i &lt; X_i &lt; v_i, \lambda] = u_i
++ \frac{1}{\lambda} - \frac{v_i e^{-\lambda (v_i - u_i)} - u_i
+e^{0}}{e^{-\lambda u_i} - e^{-\lambda v_i}} = \frac{1}{\lambda} +
+\frac{u_i e^{-\lambda u_i} - v_i e^{-\lambda v_i}}{e^{-\lambda u_i} -
+e^{-\lambda v_i}}
+\]</span></p>
+<p>因此，Q函数简化为：<br />
+<span class="math display">\[
+Q(\lambda|\lambda^{(k)}) = n\ln\lambda - \lambda \sum_{i=1}^n
+\mu_i(\lambda^{(k)})
+\]</span></p>
+</div>
+<div id="m步极大化q函数" class="section level4">
+<h4>3. M步：极大化Q函数</h4>
+<p>对 <span class="math inline">\(Q(\lambda|\lambda^{(k)})\)</span>
+求导并令导数为0，得：<br />
+<span class="math display">\[
+\frac{dQ}{d\lambda} = \frac{n}{\lambda} - \sum_{i=1}^n
+\mu_i(\lambda^{(k)}) = 0 \implies \lambda^{(k+1)} =
+\frac{n}{\sum_{i=1}^n \mu_i(\lambda^{(k)})}
+\]</span></p>
+<p>EM迭代公式总结：<br />
+1. <strong>初始化</strong>：取 <span class="math inline">\(\lambda^{(0)}\)</span>（同N-R法）；<br />
+2. <strong>E步</strong>：对每个 <span class="math inline">\(i\)</span>，计算 <span class="math inline">\(\mu_i(\lambda^{(k)}) = \frac{1}{\lambda^{(k)}} +
+\frac{u_i e^{-\lambda^{(k)} u_i} - v_i e^{-\lambda^{(k)}
+v_i}}{e^{-\lambda^{(k)} u_i} - e^{-\lambda^{(k)} v_i}}\)</span>；<br />
+3. <strong>M步</strong>：更新 <span class="math inline">\(\lambda^{(k+1)} = \frac{n}{\sum_{i=1}^n
+\mu_i(\lambda^{(k)})}\)</span>；<br />
+4. <strong>停止准则</strong>：<span class="math inline">\(|\lambda^{(k+1)} - \lambda^{(k)}| &lt;
+\epsilon\)</span>。</p>
+</div>
+<div id="三em算法的收敛性证明" class="section level4">
+<h4>三、EM算法的收敛性证明</h4>
+</div>
+<div id="收敛于mle" class="section level4">
+<h4>1. 收敛于MLE</h4>
+<p>EM算法的核心性质是<strong>对数似然单调递增</strong>：对任意迭代步
+<span class="math inline">\(k\)</span>，有<br />
+<span class="math display">\[
+\ell(\lambda^{(k+1)}) \geq \ell(\lambda^{(k)})
+\]</span><br />
+证明：由Q函数定义及M步的极大性，<br />
+<span class="math display">\[
+\ell(\lambda^{(k+1)}) \geq Q(\lambda^{(k+1)}|\lambda^{(k)}) \geq
+Q(\lambda^{(k)}|\lambda^{(k)}) = \ell(\lambda^{(k)})
+\]</span><br />
+又 <span class="math inline">\(\ell(\lambda)\)</span>
+有上界（似然函数非负且有限），故 <span class="math inline">\(\{\ell(\lambda^{(k)})\}\)</span> 收敛于某极限
+<span class="math inline">\(L^*\)</span>。</p>
+<p>进一步，由 <span class="math inline">\(\ell(\lambda)\)</span>
+严格凹且唯一极大值点为 <span class="math inline">\(\hat{\lambda}_{\text{MLE}}\)</span>，单调递增序列
+<span class="math inline">\(\{\lambda^{(k)}\}\)</span> 必收敛于 <span class="math inline">\(\hat{\lambda}_{\text{MLE}}\)</span>（否则存在另一极大值点，矛盾）。</p>
+</div>
+<div id="线性收敛速度" class="section level4">
+<h4>2. 线性收敛速度</h4>
+<p>EM算法的收敛速度由<strong>观测信息矩阵</strong>与<strong>完全信息矩阵</strong>的关系决定：<br />
+完全信息矩阵 <span class="math inline">\(I_c(\lambda) =
+-\mathbb{E}[\ell_c&#39;&#39;(\lambda|X)] =
+\frac{n}{\lambda^2}\)</span>（由 <span class="math inline">\(\ell_c&#39;&#39;(\lambda) =
+-\frac{n}{\lambda^2}\)</span>）；<br />
+观测信息矩阵 <span class="math inline">\(I(\lambda) =
+-\mathbb{E}[\ell&#39;&#39;(\lambda|Y)] = \sum_{i=1}^n \frac{(v_i -
+u_i)^2 e^{-\lambda (v_i - u_i)}}{\left(1 - e^{-\lambda (v_i -
+u_i)}\right)^2}\)</span>（即 <span class="math inline">\(-\ell&#39;&#39;(\lambda)\)</span>）。</p>
+<p>EM算法在 <span class="math inline">\(\hat{\lambda}_{\text{MLE}}\)</span>
+附近的迭代可近似为线性化形式：<br />
+<span class="math display">\[
+\hat{\lambda}_{\text{MLE}} - \lambda^{(k+1)} \approx \left(I -
+I_c(\hat{\lambda}_{\text{MLE}})^{-1}
+I(\hat{\lambda}_{\text{MLE}})\right) \left(\hat{\lambda}_{\text{MLE}} -
+\lambda^{(k)}\right)
+\]</span><br />
+其中 <span class="math inline">\(I - I_c^{-1} I\)</span>
+为<strong>收敛矩阵</strong>，其谱半径 <span class="math inline">\(\rho
+&lt; 1\)</span>（因 <span class="math inline">\(I_c &gt;
+I\)</span>，可由信息不等式证明），故EM算法具有<strong>线性收敛速度</strong>（迭代误差按
+<span class="math inline">\(\rho^k\)</span> 衰减）。</p>
+</div>
+</div>
+<div id="编程" class="section level3">
+<h3>(2) 编程</h3>
+<pre><code>## 初始值 lambda0 = 0.071942</code></pre>
+<pre><code>## 
+## === 牛顿-拉夫逊法结果 ===</code></pre>
+<pre><code>## 最终MLE: λ_hat = 0.0719735</code></pre>
+<pre><code>## 迭代次数: 3 步</code></pre>
+<pre><code>## 迭代序列（前5步）: 0.071942 0.071973 0.071973 0.071973</code></pre>
+<pre><code>## 
+## === EM算法结果 ===</code></pre>
+<pre><code>## 最终MLE: λ_hat = 0.0719735</code></pre>
+<pre><code>## 迭代次数: 3 步</code></pre>
+<pre><code>## 迭代序列（前5步）: 0.071942 0.071973 0.071973 0.071973</code></pre>
+</div>
+<div id="收敛速度比较" class="section level3">
+<h3>（3）收敛速度比较</h3>
+<pre><code>## 
+## === 收敛速度对比 ===</code></pre>
+<pre><code>## 1. 迭代次数（达到精度 1e-08 ）：</code></pre>
+<pre><code>##    N-R法: 3 步 | EM算法: 3 步</code></pre>
+<pre><code>## 
+## 2. 平均误差衰减率（稳定阶段）：</code></pre>
+<pre><code>##    N-R法: 0.000216 （二次收敛，衰减率递减）</code></pre>
+<pre><code>##    EM算法: 0.000432 （线性收敛，衰减率近常数）</code></pre>
+<pre><code>## 
+## 3. 初始误差（k=0）： 3.1e-05</code></pre>
+<pre><code>##    最终误差（k=最后一步）： 0</code></pre>
+<p><img role="img" src="data:image/png;base64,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" /><!-- --></p>
+</div>
+</div>
+
+
+
+<!-- code folding -->
+
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
