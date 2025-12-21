@@ -14,8 +14,8 @@ Description: A collection of R and Rcpp functions developed for the
  homework assignments and simulation studies conducted throughout 
  the semester.
 License: GPL (>= 2)
-Imports: Rcpp, stats,glmnet,utils,MASS
-Suggests: knitr, rmarkdown,microbenchmark,rbenchmark,ggplot2,DAAG, boot, bootstrap, dplyr, foreach, doParallel, moments, flare
+Imports: Rcpp, stats,glmnet,utils,MASS, flare
+Suggests: knitr, rmarkdown,microbenchmark,rbenchmark,ggplot2,DAAG, boot, bootstrap, dplyr, foreach, doParallel, moments
 LinkingTo: Rcpp
 RoxygenNote: 7.3.3
 Roxygen: list(markdown = TRUE)
